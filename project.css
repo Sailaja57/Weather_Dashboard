@@ -1,0 +1,65 @@
+body {
+    background-image: url('weather.jpg'); /* Default background image */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heading styling */
+h1 {
+    margin-top: 50px;
+    font-size: 36px;
+    color: #ffcccc;
+}
+
+/* Weather container */
+.container {
+    background-color: rgba(0, 0, 0, 0.6); /* Transparent dark background */
+    padding: 30px 20px;
+    border-radius: 15px;
+    width: 320px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Input box */
+input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6600;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
+
+/* Output text */
+p {
+    font-size: 18px;
+    margin: 10px 0;
+}
